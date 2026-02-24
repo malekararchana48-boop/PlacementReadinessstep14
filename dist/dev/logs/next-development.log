@@ -1,0 +1,8 @@
+[00:00:01.050] Server  LOG     
+[00:00:01.050] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.051] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.051] Server  LOG       	- include was updated to add 'dist/types/**/*.ts'
+[00:00:01.052] Server  LOG       	- include was updated to add 'dist/dev/types/**/*.ts'
+[00:00:01.052] Server  LOG     
+[00:00:01.211] Server  LOG     ✓ Ready in 881ms
